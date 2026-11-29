@@ -1,0 +1,34 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  export-android:
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.1.1
+    steps:
+      - name: Скачивание проекта
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Подготовка шаблонов экспорта
+        run: |
+          mkdir -v -p ~/.local/share/godot/export_templates
+          mv /root/.local/share/godot/export_templates/* ~/.local/share/godot/export_templates/ || true
+
+      - name: Сборка APK
+        run: |
+          mkdir -v -p build/android
+          cd HDM
+          godot --headless --verbose --export-debug "GameS" ../build/android/houh.apk
+
+      - name: Загрузка готового APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: GameS-Android-APK
+          path: build/android/houh.apk
