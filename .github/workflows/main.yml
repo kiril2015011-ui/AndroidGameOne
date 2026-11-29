@@ -16,14 +16,16 @@ jobs:
         with:
           lfs: true
 
-      - name: Подготовка шаблонов экспорта
+      - name: Подготовка шаблонов и ключа подписи
         run: |
           mkdir -v -p ~/.local/share/godot/export_templates
           mv /root/.local/share/godot/export_templates/* ~/.local/share/godot/export_templates/ || true
+          keytool -keyalg RSA -genkeypair -alias androiddebugkey -keypass android -keystore debug.keystore -storepass android -dname "CN=Android Debug,O=Android,C=US" -validity 9999
 
-      - name: Сборка APK
+      - name: Проверка файлов и сборка APK
         run: |
           mkdir -v -p build/android
+          ls -la HDM
           cd HDM
           godot --headless --verbose --export-debug "GameS" ../build/android/houh.apk
 
@@ -32,3 +34,4 @@ jobs:
         with:
           name: GameS-Android-APK
           path: build/android/houh.apk
+          if-no-files-found: error
