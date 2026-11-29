@@ -1,0 +1,127 @@
+[gd_scene load_steps=6 format=3 uid="uid://bcyeabkfdhct0"]
+
+[ext_resource type="Texture2D" uid="uid://x4hm60f34nhx" path="res://untitled.png" id="1_kqvcb"]
+[ext_resource type="Script" path="res://Player.gd" id="2_h0j2a"]
+[ext_resource type="Script" path="res://ColorRect.gd" id="3_434pl"]
+[ext_resource type="Script" path="res://Siuegf.gd" id="4_35ryh"]
+[ext_resource type="Script" path="res://dfehiuheu.gd" id="5_0u2bo"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="ColorRect9" type="ColorRect" parent="."]
+offset_left = -123.0
+offset_top = -65.0
+offset_right = 1019.0
+offset_bottom = 1326.0
+color = Color(0, 0, 0, 1)
+
+[node name="Player" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(425, 1075)
+scale = Vector2(4.82031, 5.49219)
+texture = ExtResource("1_kqvcb")
+script = ExtResource("2_h0j2a")
+
+[node name="ColorRect" type="ColorRect" parent="Player"]
+anchors_preset = -1
+anchor_top = -0.439
+anchor_bottom = 0.766
+offset_left = -20.0
+offset_top = 21.096
+offset_right = 12.0
+offset_bottom = -39.024
+color = Color(1, 0.32549, 0, 0)
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = 249.0
+offset_top = -23.0
+offset_right = 326.0
+offset_bottom = 50.0
+color = Color(0.498039, 0.658824, 1, 1)
+script = ExtResource("3_434pl")
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+offset_left = 249.0
+offset_top = -23.0
+offset_right = 326.0
+offset_bottom = 50.0
+color = Color(0.498039, 0.658824, 1, 1)
+script = ExtResource("3_434pl")
+
+[node name="ColorRect3" type="ColorRect" parent="."]
+offset_left = 249.0
+offset_top = -23.0
+offset_right = 326.0
+offset_bottom = 50.0
+color = Color(0.498039, 0.658824, 1, 1)
+script = ExtResource("3_434pl")
+
+[node name="ColorRect4" type="ColorRect" parent="."]
+offset_left = 249.0
+offset_top = -23.0
+offset_right = 326.0
+offset_bottom = 50.0
+color = Color(0.498039, 0.658824, 1, 1)
+script = ExtResource("3_434pl")
+
+[node name="ColorRect5" type="ColorRect" parent="."]
+offset_left = 249.0
+offset_top = -23.0
+offset_right = 326.0
+offset_bottom = 50.0
+color = Color(0.498039, 0.658824, 1, 1)
+script = ExtResource("3_434pl")
+
+[node name="ColorRect6" type="ColorRect" parent="."]
+offset_left = 249.0
+offset_top = -23.0
+offset_right = 326.0
+offset_bottom = 50.0
+color = Color(0.498039, 0.658824, 1, 1)
+script = ExtResource("3_434pl")
+
+[node name="ColorRect7" type="ColorRect" parent="."]
+offset_left = 249.0
+offset_top = -23.0
+offset_right = 326.0
+offset_bottom = 50.0
+color = Color(0.498039, 0.658824, 1, 1)
+script = ExtResource("3_434pl")
+
+[node name="ColorRect8" type="ColorRect" parent="."]
+offset_left = 249.0
+offset_top = -23.0
+offset_right = 326.0
+offset_bottom = 50.0
+color = Color(0.498039, 0.658824, 1, 1)
+script = ExtResource("3_434pl")
+
+[node name="Button" type="Button" parent="."]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = 1006.0
+offset_right = 155.0
+offset_bottom = 1122.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 70
+text = ">"
+script = ExtResource("4_35ryh")
+
+[node name="Button2" type="Button" parent="."]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 728.0
+offset_top = 1009.0
+offset_right = 835.0
+offset_bottom = 1125.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 70
+text = "<
+"
+script = ExtResource("5_0u2bo")
